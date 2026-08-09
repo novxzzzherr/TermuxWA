@@ -1,0 +1,2 @@
+# TermuxWA
+Jangan Disalahgunakan 
